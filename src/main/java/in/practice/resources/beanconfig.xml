@@ -5,19 +5,34 @@
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
         http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd"> <!-- bean definitions here -->
 
-		 <bean class="in.practice.beans.Order" id="order">
+		 <bean class="in.practice.beans.Order" id="order" scope="singleton" autowire="byType" init-method="init" destroy-method="destroy">
 		     <constructor-arg value="5001"/>
 		     <constructor-arg value="2499.50"/>
+		     <constructor-arg ref="customer"/>
 		 </bean>
+		 
+		     <bean class="in.practice.beans.Coupon" id="coupon1">
+		     <constructor-arg value="OMNI209"/>
+		 </bean>
+		 
+		     <bean class="in.practice.beans.Coupon" id="coupon2" primary="true">
+		     <constructor-arg value="INTERCHANGE8809"/>
+		 </bean>
+		 
 		 <bean class="in.practice.beans.Address" id = "address">
 		     <property name= "city" value="Pune"/>
 		     <property name= "state" value="Maharashtra"/>
 		 </bean>
-		<bean class="in.practice.beans.Customer" id = "customer1" scope="prototype">
+		 
+		 <bean class="in.practice.beans.Payment" id = "payment" scope="prototype">
+		     <constructor-arg type="java.lang.String" value="UPI"/>
+		     <constructor-arg index="1" value="PhonePe"/>
+		 </bean>
+		 
+		<bean class="in.practice.beans.Customer" id = "customer1">
 		    <property name = "id" value = "101"/>
 		    <property name = "name" value = "Devansh"/>
 		    <property name = "addr" ref = "address"/>
-		    <property name = "" ref = "order'
 		</bean>
 		
 </beans>

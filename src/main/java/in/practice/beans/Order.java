@@ -15,5 +15,10 @@ public class Order {
 		System.out.println("Order ID: " + orderId);
 		System.out.println("Amount : " + amount);
 	}
-	
+	public void init() {
+		System.out.println("Order bean initialized...");
+	}
+	public void destroy() {
+		System.out.println("Order bean destroyed...");
+	}
 }
