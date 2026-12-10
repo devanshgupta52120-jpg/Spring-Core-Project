@@ -8,14 +8,14 @@
 		 <bean class="in.practice.beans.Order" id="order" scope="singleton" autowire="byType" init-method="init" destroy-method="destroy">
 		     <constructor-arg value="5001"/>
 		     <constructor-arg value="2499.50"/>
-		     <constructor-arg ref="customer"/>
+		     <constructor-arg ref="customer1"/>
 		 </bean>
 		 
-		     <bean class="in.practice.beans.Coupon" id="coupon1">
+		 <bean class="in.practice.beans.Coupon" id="coupon1">
 		     <constructor-arg value="OMNI209"/>
 		 </bean>
-		 
-		     <bean class="in.practice.beans.Coupon" id="coupon2" primary="true">
+
+		 <bean class="in.practice.beans.Coupon" id="coupon2" primary="true">
 		     <constructor-arg value="INTERCHANGE8809"/>
 		 </bean>
 		 

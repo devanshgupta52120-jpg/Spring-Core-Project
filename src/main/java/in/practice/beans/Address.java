@@ -4,8 +4,10 @@ public class Address {
 	private String city;
 	private String state;
 	
+	public Address() {
+		System.out.println("Address bean is created...");		
+	}
 	public Address(String city,String state){
-	    System.out.println("Address bean is created...");
 		this.city = city;
 		this.state = state;
 	}

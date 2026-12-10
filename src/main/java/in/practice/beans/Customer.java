@@ -1,7 +1,5 @@
 package in.practice.beans;
 
-import java.util.jar.Attributes.Name;
-
 public class Customer {
 	private int id;
 	private String name;
